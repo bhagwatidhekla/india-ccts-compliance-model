@@ -7,10 +7,10 @@ A5,fy26_lever_share,0.5833,share,"Lever savings in FY2025-26 counted for 7 of 12
 A6,mahan_rtc_mw,100,MW,"Round-the-clock equivalent of the Mahan project (361 MW wind and solar plus 60 MW pumped storage). Assumed like Aditya, where about 330 MW of assets back 100 MW RTC."
 A7,mahan_rtc_start_month,6,months into FY,"Mahan RTC starts in Q2 FY2026-27 (IAR). Assumed from October 2026, so 6 months in FY2026-27."
 A8,ee_growth,2,x FY26 savings,"Energy efficiency savings repeat in FY2026-27 at the FY26 level, so savings against the FY24 baseline double by FY27."
-A9,ee_allocation,pro rata,label,"Energy efficiency savings shared between smelters in proportion to baseline emissions. Refineries get none."
+A9,ee_allocation,pro rata,label,Energy efficiency savings shared between smelters in proportion to baseline emissions. Refineries get none.
 A10,aditya_fy26_in_baseline,0,flag,"The Aditya RTC supply started after the FY2023-24 baseline, so its FY26 and FY27 output lowers Aditya's GEI."
-A11,captive_cost,3.5,INR/kWh,"Cost of captive coal power at the smelters. Not published by Hindalco. Assumed; tested from Rs 3.0 to 4.5."
-A12,captive_cost_low,3.0,INR/kWh,"Low case for captive power cost."
-A13,captive_cost_high,4.5,INR/kWh,"High case for captive power cost."
-A14,ccc_deductible_cbam,0,flag,"Whether CBAM accepts CCTS costs as a carbon price paid under Implementing Regulation (EU) 2026/2498. Unclear for an intensity baseline-and-credit scheme. Shown as a hypothetical upper bound only."
-A15,refinery_levers,0,flag,"No lever modelled for refineries; their GEI stays at baseline."
+A11,captive_cost,3.5,INR/kWh,Cost of captive coal power at the smelters. Not published by Hindalco. Assumed; tested from Rs 3.0 to 4.5.
+A12,captive_cost_low,3.0,INR/kWh,Low case for captive power cost.
+A13,captive_cost_high,4.5,INR/kWh,High case for captive power cost.
+A14,ccc_deductible_cbam,0,flag,"Whether CBAM deducts CCTS costs as a carbon price paid. IR (EU) 2026/2498 lists India in Annex II, but only a price effectively paid and evidenced can be deducted, and no CCC has traded yet. Shown as a hypothetical upper bound only."
+A15,refinery_levers,0,flag,No lever modelled for refineries; their GEI stays at baseline.

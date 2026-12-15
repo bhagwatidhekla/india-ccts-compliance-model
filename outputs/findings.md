@@ -22,7 +22,7 @@ Independent learning project on public data. Rules as at December 2026. Credit p
 6. Renewable power costs about Rs 1,743 per tCO2 avoided (Rs 747 to Rs 2,241 on the captive cost range). That is above the central credit price. Closing the Hirakud and Renukoot gaps would need about 64 MW of RTC power at a premium of Rs 83.3 crore, against Rs 47.8 crore of credits. Renewable power beats credits only above about Rs 1,743 a credit.
 7. No credit has traded yet. If a unit cannot buy credits in time, it pays environmental compensation at twice the average price. With the planned levers that is up to Rs 118.4 crore for FY2026-27; with no change, Rs 263.5 crore.
 8. The timing of the Mahan RTC supply moves the result most: a swing of Rs 56.1 crore between no RTC in FY2026-27 and nine months of it. Energy efficiency follows (Rs 29.4 crore).
-9. The CCTS barely touches the EU CBAM bill. Even if the EU accepted CCTS costs as a carbon price paid (unclear today), the deduction would be about EUR 0.87 per tonne of ingot. Putting the whole credit bill on each tonne gives at most EUR 8.38, or 9% of the 2030 CBAM cost.
+9. The CCTS barely touches the EU CBAM bill. Even if the EU accepted CCTS costs as a carbon price paid (India is listed in the EU deduction rules, but a unit must prove a price actually paid, and no credit has a price yet), the deduction would be about EUR 0.87 per tonne of ingot. Putting the whole credit bill on each tonne gives at most EUR 8.38, or 9% of the 2030 CBAM cost.
 
 ## What would change the answer
 
@@ -31,4 +31,4 @@ Independent learning project on public data. Rules as at December 2026. Credit p
 - Real exchange prices once CCC trading starts.
 - Unit production for FY2025-26 and FY2026-27.
 - Plant cost data for captive power, which sets the renewable premium.
-- An EU decision on whether intensity schemes like the CCTS count as a carbon price paid.
+- How the EU and UK will turn CCTS costs into a deduction. The EU rules list India, and the UK recognised the CCTS for relief from January 2027, but a unit that meets its target pays nothing to deduct.

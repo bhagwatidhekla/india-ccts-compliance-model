@@ -11,7 +11,9 @@ Seven Hindalco units (four smelters, three alumina refineries) are obligated ent
 - **Greenhouse Gases Emission Intensity Target Rules, 2025 (G.S.R. 739(E), 8 October 2025), amended 16 January 2026**: Unit baselines and FY2025-26 and FY2026-27 targets; credits (rule 5); environmental compensation at twice the price (rule 6).
 - **BEE Detailed Procedure for Compliance Mechanism under CCTS, v1.0 (July 2024)**: Gate-to-gate boundary, captive power as direct emissions, renewable power at zero, reporting and verification.
 - **CERC (Terms and Conditions for Purchase and Sale of Carbon Credit Certificates) Regulations, 2026 (notified 27 February 2026)**: Trading on power exchanges, banking.
-- **Implementing Regulation (EU) 2026/2498 (16 November 2026)**: CBAM deduction for carbon price paid, used only for the hypothetical link.
+- **Implementing Regulation (EU) 2026/2498 (16 November 2026; in force 19 November 2026, applies from 1 January 2026)**: CBAM deduction for carbon price paid; its Annex II lists India. Used only for the hypothetical link.
+- **HM Treasury, UK CBAM list of qualifying carbon pricing schemes (CCTS added September 2026)**: UK relief for CCTS costs from 1 January 2027.
+- **Draft GEI targets for aluminium (MoEFCC, April 2025), as reported by Alcircle**: Peer check against Vedanta.
 
 ## 3. Formula
 
@@ -61,7 +63,7 @@ Abatement cost = (RTC tariff - captive power cost) x 1,000 / captive emission fa
 
 ## 8. Link to the EU CBAM (hypothetical)
 
-Implementing Regulation (EU) 2026/2498 allows a deduction for a carbon price paid in the country of origin. Whether an intensity scheme like the CCTS qualifies is unclear (A14). If it did, the no-change credit bill spread over smelter emissions is Rs 50.17 (EUR 0.47) per tCO2. On 1.856 t of direct emissions per tonne of ingot (from the CBAM case study), that is EUR 0.87 per tonne.
+Implementing Regulation (EU) 2026/2498 allows a deduction for a carbon price paid in the country of origin. Its Annex II lists India, and it counts baseline-and-credit systems. But only the price effectively paid can be deducted, after any free credits or other compensation, and it must be evidenced (A14). A unit that meets its target pays nothing, and no credit has traded. If the whole credit bill did count, the no-change credit bill spread over smelter emissions is Rs 50.17 (EUR 0.47) per tCO2. On 1.856 t of direct emissions per tonne of ingot (from the CBAM case study), that is EUR 0.87 per tonne.
 
 ## 9. Assumptions
 
@@ -80,9 +82,27 @@ Implementing Regulation (EU) 2026/2498 allows a deduction for a carbon price pai
 | A11 | captive_cost | 3.5 INR/kWh | Cost of captive coal power at the smelters. Not published by Hindalco. Assumed; tested from Rs 3.0 to 4.5. |
 | A12 | captive_cost_low | 3.0 INR/kWh | Low case for captive power cost. |
 | A13 | captive_cost_high | 4.5 INR/kWh | High case for captive power cost. |
-| A14 | ccc_deductible_cbam | 0 flag | Whether CBAM accepts CCTS costs as a carbon price paid under Implementing Regulation (EU) 2026/2498. Unclear for an intensity baseline-and-credit scheme. Shown as a hypothetical upper bound only. |
+| A14 | ccc_deductible_cbam | 0 flag | Whether CBAM deducts CCTS costs as a carbon price paid. IR (EU) 2026/2498 lists India in Annex II, but only a price effectively paid and evidenced can be deducted, and no CCC has traded yet. Shown as a hypothetical upper bound only. |
 | A15 | refinery_levers | 0 flag | No lever modelled for refineries; their GEI stays at baseline. |
 
-## 10. Checks
+## 10. How it compares with real CCTS analysis
+
+| Unit | Baseline GEI | FY2025-26 cut | FY2026-27 cut |
+|---|---:|---:|---:|
+| Mahan smelter (Singrauli) | 15.6301 | -1.33% | -4.80% |
+| Aditya smelter (Lapanga) | 16.1084 | -1.37% | -4.94% |
+| Hirakud smelter | 19.1963 | -1.64% | -5.90% |
+| Renukoot smelter | 20.5549 | -1.35% | -4.87% |
+| Belagavi refinery | 0.5453 | -1.27% | -4.51% |
+| Utkal Alumina refinery (Rayagada) | 0.8361 | -1.02% | -3.64% |
+| Muri refinery | 1.3989 | none | -6.32% |
+| Vedanta (draft, April 2025) | 13.4927 | -1.98% | -4.94% |
+
+- **Hindalco's own estimate.** The no-change FY2026-27 bill at Rs 1,000 is Rs 131.7 crore, within 7% of the Rs 141 crore exposure in Hindalco's risk register. That is the strongest check on the method.
+- **Peer targets.** In the April 2025 draft, Vedanta's aluminium unit had a 2.0% cut for FY2025-26 and 4.9% by FY2026-27, the same order as Hindalco's smelters. Its baseline of 13.49 t is below every Hindalco smelter, so each Hindalco smelter needs a larger cut in tonnes for the same percentage. The final gazette values for Vedanta were not checked.
+- **Credit prices.** No credit had been issued or traded on any exchange by December 2026. Trading is expected in early 2027, after CERC's hearing on exchange contracts on 12 January 2027. One market commentary projects Rs 400 to 1,200 a credit, which sits in the lower half of this model's Rs 500 to 2,000 range.
+- **Link to border taxes.** The EU deduction rules list India, and the UK added the CCTS to its list of qualifying schemes from January 2027. Both deduct only what was actually paid, so the hypothetical link in section 8 stays an upper bound.
+
+## 11. Checks
 
 The workbook calculates every case, year and unit with live formulas. The Checks sheet compares 63 values with `ccts.py`, including a hand calculation for Renukoot and a test that the no-change cost lands within 10% of Hindalco's own estimate. All pass. `ccts.checks()` runs 12 more tests in Python.

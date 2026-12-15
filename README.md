@@ -63,7 +63,9 @@ Open the workbook in Excel. Blue cells are inputs. Change a value and every shee
 | Greenhouse Gases Emission Intensity Target Rules, 2025 (G.S.R. 739(E), 8 October 2025), amended 16 January 2026 | Unit baselines and FY2025-26 and FY2026-27 targets; credits (rule 5); environmental compensation at twice the price (rule 6) |
 | BEE Detailed Procedure for Compliance Mechanism under CCTS, v1.0 (July 2024) | Gate-to-gate boundary, captive power as direct emissions, renewable power at zero, reporting and verification |
 | CERC (Terms and Conditions for Purchase and Sale of Carbon Credit Certificates) Regulations, 2026 (notified 27 February 2026) | Trading on power exchanges, banking |
-| Implementing Regulation (EU) 2026/2498 (16 November 2026) | CBAM deduction for carbon price paid, used only for the hypothetical link |
+| Implementing Regulation (EU) 2026/2498 (16 November 2026; in force 19 November 2026, applies from 1 January 2026) | CBAM deduction for carbon price paid; its Annex II lists India. Used only for the hypothetical link |
+| HM Treasury, UK CBAM list of qualifying carbon pricing schemes (CCTS added September 2026) | UK relief for CCTS costs from 1 January 2027 |
+| Draft GEI targets for aluminium (MoEFCC, April 2025), as reported by Alcircle | Peer check against Vedanta |
 
 ## Note
 
