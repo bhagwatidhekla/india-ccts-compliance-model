@@ -1,0 +1,8 @@
+id,unit,subsector,state,reg_no,output_t,baseline_gei,target_fy26,target_fy27,source
+MAH,Mahan smelter (Singrauli),Smelter,Madhya Pradesh,ALMOE002MP,374049,15.6301,15.4217,14.8806,"GEI Target Rules 2025, G.S.R. 739(E), 8 Oct 2025, Table 1 row 2"
+ADI,Aditya smelter (Lapanga),Smelter,Odisha,ALMOE004OD,372000,16.1084,15.8870,15.3120,"G.S.R. 739(E), Table 1 row 4"
+HIR,Hirakud smelter,Smelter,Odisha,ALMOE007OD,178830,19.1963,18.8819,18.0637,"G.S.R. 739(E), Table 1 row 7"
+REN,Renukoot smelter,Smelter,Uttar Pradesh,ALMOE008UP,423704,20.5549,20.2767,19.5543,"G.S.R. 739(E), Table 1 row 8"
+BEL,Belagavi refinery,Refinery,Karnataka,ALMOE009KA,289121,0.5453,0.5384,0.5207,"G.S.R. 739(E), Table 1 row 9"
+UTK,Utkal Alumina refinery (Rayagada),Refinery,Odisha,ALMOE010OD,2445383,0.8361,0.8276,0.8057,"G.S.R. 739(E), Table 1 row 10"
+MUR,Muri refinery,Refinery,Jharkhand,ALMOE013JH,372507,1.3989,,1.3105,"G.S.R. 739(E), Table 1 row 13 (no FY2025-26 target shown)"
